@@ -250,7 +250,7 @@ export function MapCanvas({
               `<div class="text-xs space-y-1 max-w-xs">
                 <div class="font-semibold text-white">${props.name || "Feature"}</div>
                 ${simBadge}
-                <div class="text-slate-300">${detail}</div>
+                <div class="text-zinc-300">${detail}</div>
                 <div class="text-[10px] text-amber-300">Illustrative educational simulation</div>
               </div>`
             )
@@ -363,7 +363,7 @@ export function MapCanvas({
           <div class="text-[11px] font-medium text-cyan-300">
             Impact score: ${focusedImpact.impact_score}/100 • ${focusedImpact.status_label}
           </div>
-          <div class="text-slate-300">${focusedImpact.reason}</div>
+          <div class="text-zinc-300">${focusedImpact.reason}</div>
         </div>`
       )
       .addTo(map);
