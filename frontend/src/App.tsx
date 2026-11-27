@@ -298,7 +298,7 @@ export default function App() {
       {showLanding && <LandingScreen onStart={() => setShowLanding(false)} />}
 
       <TopBar
-        areaName={world?.name ?? "Constructing 3D neighbourhood..."}
+        areaName={world?.name || "Constructing 3D neighbourhood..."}
         isDemo={world?.is_demo ?? false}
         aiOpen={aiOpen}
         onToggleAI={() => setAiOpen((v) => !v)}
@@ -321,14 +321,14 @@ export default function App() {
         <ControlPanel
           world={world}
           cachedAreas={cachedAreas}
+          onSelectCachedArea={handleSelectCachedArea}
           isBuildingWorld={isBuildingWorld}
           layers={layers}
           onToggleLayer={handleToggleLayer}
-          is3D={is3D}
-          onToggle3D={() => setIs3D((v) => !v)}
           elevationScale={elevationScale}
           onChangeElevationScale={setElevationScale}
-          onSelectCachedArea={handleSelectCachedArea}
+          is3D={is3D}
+          onToggle3D={() => setIs3D((v) => !v)}
           onResetView={() => setResetSignal((n) => n + 1)}
           onLoadOfflineDemo={handleLoadOfflineDemo}
           onSearch={handleSearch}
@@ -355,8 +355,8 @@ export default function App() {
             world={world}
             simulation={simulation}
             layers={layers}
-            is3D={is3D}
             elevationScale={elevationScale}
+            is3D={is3D}
             resetSignal={resetSignal}
             focusedImpact={focusedImpact}
             onInspect={handleInspect}
