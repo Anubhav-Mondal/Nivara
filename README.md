@@ -1,5 +1,6 @@
 <div align="center">
-# 🌊 Nivara
+
+# Nivara
  
 ### 3D Flood Preparedness & Neighbourhood Impact Simulator
  
